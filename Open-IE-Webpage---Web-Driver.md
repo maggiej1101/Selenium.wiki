@@ -1,4 +1,4 @@
-I am working on upgrade selenium framework code on a new Application which mainly using IE. 
+
 COde is updated as following:
 		File file = new File('filepath');
 		System.out.print(file.getAbsolutePath());
