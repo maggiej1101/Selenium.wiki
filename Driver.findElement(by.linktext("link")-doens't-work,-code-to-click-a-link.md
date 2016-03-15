@@ -1,3 +1,5 @@
+Code used to click the link:
+when the link is in a frame.
 driver.switchTo().frame(driver.findElement(By.id("iFrm")));
 driver.switchTo().frame("nav");
 driver.findElement(By.linkText("Switch")).click();
